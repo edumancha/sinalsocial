@@ -127,7 +127,7 @@ S['08_faq_1'] = cover('DÚVIDAS', 'Perguntas <span class="gold">frequentes</span
 S['08_faq_2'] = faq('Posso estudar pelo celular?', 'Pode. A plataforma funciona no <b>celular, tablet ou computador</b>, e seu progresso fica salvo.', 2, n)
 S['08_faq_3'] = faq('E se eu não passar na avaliação?', 'Sem problema: as <b>tentativas são ilimitadas</b> e a correção é comentada, para você entender cada resposta.', 3, n)
 S['08_faq_4'] = faq('Quando recebo o certificado?', 'Assim que concluir <b>100% das aulas</b> e for aprovado com <b>70% ou mais</b> na avaliação final.', 4, n)
-S['08_faq_5'] = faq('Como validar o certificado?', 'Basta ler o <b>QR Code</b> impresso nele ou consultar o código de autenticidade no site.', 5, n, True, CTA)
+S['08_faq_5'] = faq('Como validar o certificado?', 'Basta ler o <b>QR Code</b> impresso nele ou digitar o código em <b>sinalcursosonline.com.br/validar</b>.', 5, n, True, CTA)
 # 09 — CTA final
 S['09_comece-hoje'] = page(f'''<div style="margin-top:80px;text-align:center"><img class="biglogo" src="{LOGO}" style="width:500px;height:488px">
 <h1 style="margin-top:10px;font-size:88px">Comece <span class="gold">hoje</span></h1>

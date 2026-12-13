@@ -14,10 +14,18 @@ Categoria do perfil: Escola / Educação
 
 Cursos · Como funciona · Certificado · Dúvidas · Depoimentos
 
-## Ordem de publicação
+## Programação (às 19h)
 
-Publique de 01 a 09. No perfil, o 09 fica no topo à esquerda.
-Ritmo sugerido: 3 posts por semana (seg/qua/sex), por 3 semanas.
+- 01 Reel lançamento: publicado em 13/12
+- 02 Como funciona: publicado em 13/12
+- 03 Certificado: seg 14/12
+- 04 Áreas: ter 15/12
+- 05 Preço: qua 16/12
+- 06 Curso livre: qui 17/12
+- 07 Personal Organizer: sex 18/12
+- 08 FAQ: sáb 19/12
+- 09 Comece hoje: dom 20/12
+- A partir de 22/12: um post a cada 2 dias (conteúdo novo)
 
 ---
 
@@ -83,6 +91,8 @@ Investir em você cabe no bolso. 💛
 
 Cursos a partir de R$ 49,90, com certificado, apostila em PDF e acesso pelo celular ou computador.
 
+🎟️ E tem mais: use o cupom LANCASINAL10 e ganhe 10% OFF (válido por tempo limitado!).
+
 Acesse o link na bio e escolha o seu.
 
 #cursosbaratos #cursosonline #cursoscomcertificado #sinalcursosonline
@@ -122,7 +132,7 @@ Ficou com alguma dúvida? A gente responde. 👇
 📱 Posso estudar pelo celular?
 📝 E se eu não passar na avaliação?
 📜 Quando recebo o certificado?
-🔍 Como validar o certificado?
+🔍 Como validar o certificado? (sinalcursosonline.com.br/validar)
 
 Tem outra pergunta? Deixe nos comentários!
 
