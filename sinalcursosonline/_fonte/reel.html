@@ -1,0 +1,116 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#050505;font-family:'Inter',sans-serif}
+#bg{position:absolute;inset:0}
+.el{position:absolute;left:0;right:0;text-align:center;will-change:transform,opacity}
+.gold{background:linear-gradient(180deg,#fff0bf 0%,#f0c867 40%,#b5832a 100%);-webkit-background-clip:text;color:transparent}
+.mont{font-family:'Montserrat'}
+.logo{position:absolute;left:50%;width:560px;height:545px;margin-left:-280px;mix-blend-mode:lighten;-webkit-mask:radial-gradient(circle,#000 54%,transparent 71%)}
+.kick{display:inline-block;font-weight:700;font-size:34px;letter-spacing:10px;color:#f0c867;border:2px solid rgba(240,200,103,.7);padding:18px 38px;border-radius:60px;background:rgba(240,200,103,.06)}
+.row{display:flex;align-items:center;gap:30px;margin:0 auto 46px;width:860px;text-align:left;font-size:46px;color:#f1ead9;font-weight:500;line-height:1.25}
+.ck{flex:none;width:74px;height:74px;border-radius:50%;background:linear-gradient(180deg,#f8dc8d,#c58f2a);color:#111;font-size:44px;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 0 40px rgba(240,190,80,.45)}
+.pill{display:inline-block;background:linear-gradient(180deg,#f8dc8d,#c58f2a);color:#111;font-family:'Montserrat';font-weight:800;font-size:46px;padding:30px 60px;border-radius:80px;box-shadow:0 14px 70px rgba(240,180,60,.45)}
+</style></head><body>
+<canvas id="bg" width="1080" height="1920"></canvas>
+<div id="flash" style="position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(255,225,150,.55),transparent 60%);opacity:0"></div>
+
+<img id="logo" class="logo" src="./logo.png" style="top:560px">
+<div id="name" class="el mont gold" style="top:1150px;font-weight:800;font-size:82px">Sinal Cursos Online</div>
+<div id="tag" class="el" style="top:1265px;font-size:30px;letter-spacing:8px;color:#c9a865;font-weight:600">CONHECIMENTO PRÁTICO AO SEU ALCANCE</div>
+<div id="k1" class="el" style="top:420px"><span class="kick">LANÇAMENTO OFICIAL</span></div>
+
+<div id="s2a" class="el mont" style="top:820px;font-weight:900;font-size:190px;color:#fff;letter-spacing:-4px;line-height:1">Está no</div>
+<div id="s2b" class="el mont gold" style="top:1010px;font-weight:900;font-size:230px;letter-spacing:-6px;line-height:1">AR!</div>
+<div id="s2c" class="el" style="top:1290px;font-size:46px;color:#e6dcc4;line-height:1.35">A nova plataforma de<br><b style="color:#f3d27e">cursos livres online</b></div>
+
+<div id="s3t" class="el mont" style="top:560px;font-weight:800;font-size:78px;color:#fff;line-height:1.1">Tudo o que você<br><span class="gold">precisa para crescer</span></div>
+<div id="s3l" class="el" style="top:900px">
+ <div class="row" id="r1"><div class="ck">✓</div><div>Cursos de <b style="color:#f3d27e">60h a 200h</b></div></div>
+ <div class="row" id="r2"><div class="ck">✓</div><div>Educação, Saúde, Gestão, Tecnologia e mais</div></div>
+ <div class="row" id="r3"><div class="ck">✓</div><div>Estude pelo celular, <b style="color:#f3d27e">no seu ritmo</b></div></div>
+ <div class="row" id="r4"><div class="ck">✓</div><div>Apostila em PDF e progresso salvo</div></div>
+</div>
+
+<img id="cert" src="./cert.jpg" style="position:absolute;left:50%;top:430px;width:700px;margin-left:-350px;border-radius:34px;box-shadow:0 40px 120px rgba(0,0,0,.8),0 0 0 3px rgba(240,200,103,.45),0 0 120px rgba(240,190,80,.25)">
+<div id="s4t" class="el mont" style="top:1340px;font-weight:800;font-size:74px;color:#fff;line-height:1.1">Certificado digital<br><span class="gold">com QR Code</span></div>
+
+<div id="s5a" class="el" style="top:690px;font-size:58px;color:#e6dcc4;font-weight:500">Cursos a partir de</div>
+<div id="s5b" class="el mont gold" style="top:790px;font-weight:900;font-size:205px;letter-spacing:-6px;line-height:1.05;white-space:nowrap">R$ 49,90</div>
+<div id="s5c" class="el" style="top:1110px;font-size:44px;color:#d9cfb6">Conhecimento de verdade,<br><b style="color:#f3d27e">preço que cabe no bolso</b></div>
+
+<div id="s6a" class="el mont" style="top:1080px;font-weight:900;font-size:120px;color:#fff;letter-spacing:-2px">Comece <span class="gold">hoje</span></div>
+<div id="s6b" class="el" style="top:1260px"><span class="pill">sinalcursosonline.com.br</span></div>
+<div id="s6c" class="el" style="top:1430px;font-size:40px;color:#c9a865;letter-spacing:6px;font-weight:700">ACESSE O LINK NA BIO</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const back=x=>{x=cl(x);const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+// in at a (dur d), out at b (dur e)
+function win(t,a,b,d=.5,e=.4){return eo((t-a)/d)*(1-eio((t-b)/e))}
+function set(id,o,ty=0,sc=1,blur=0){const s=$(id).style;s.opacity=o;s.transform=`translateY(${ty}px) scale(${sc})`;s.filter=blur>0.05?`blur(${blur}px)`:'none'}
+// particles
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const P=[];for(let i=0;i<170;i++)P.push({x:rnd()*1080,y:rnd()*1920,r:.8+rnd()*3.2,v:20+rnd()*70,ph:rnd()*6.28,f:.6+rnd()*2,big:rnd()<.08});
+const cx=$('bg').getContext('2d');
+function bg(t){
+ cx.globalCompositeOperation='source-over';
+ const g=cx.createRadialGradient(540,780,50,540,900,1300);g.addColorStop(0,'#1d150a');g.addColorStop(.55,'#0a0805');g.addColorStop(1,'#030303');
+ cx.fillStyle=g;cx.fillRect(0,0,1080,1920);
+ cx.globalCompositeOperation='lighter';
+ // silk curves
+ for(let k=0;k<3;k++){
+  const ph=t*.35+k*2.1, yb=1450+k*90-Math.sin(t*.3+k)*60;
+  cx.beginPath();
+  for(let x=-50;x<=1130;x+=20){const y=yb-x*.42+Math.sin(x/260+ph)*70;x==-50?cx.moveTo(x,y):cx.lineTo(x,y)}
+  const lg=cx.createLinearGradient(0,0,1080,0);const m=(Math.sin(t*.8+k)+1)/2;
+  lg.addColorStop(0,'rgba(240,190,90,0)');lg.addColorStop(cl(m*.8),`rgba(250,205,110,${.55-k*.15})`);lg.addColorStop(1,'rgba(240,190,90,0)');
+  cx.strokeStyle=lg;cx.lineWidth=k==0?4:2;cx.shadowColor='rgba(255,200,100,.9)';cx.shadowBlur=18;cx.stroke();cx.shadowBlur=0;
+ }
+ // light sweep at transitions
+ for(const ts of [0.2,3.2,6.0,8.6,10.8,12.8]){const p=(t-ts)/0.9;if(p>0&&p<1){const x=-400+p*1900;
+  const lg=cx.createLinearGradient(x-260,0,x+260,0);lg.addColorStop(0,'rgba(255,210,120,0)');lg.addColorStop(.5,`rgba(255,215,130,${.22*Math.sin(p*Math.PI)})`);lg.addColorStop(1,'rgba(255,210,120,0)');
+  cx.save();cx.translate(540,960);cx.rotate(-.35);cx.translate(-540,-960);cx.fillStyle=lg;cx.fillRect(x-300,-600,600,3200);cx.restore();}}
+ for(const p of P){let y=(p.y-p.v*t)%1920;if(y<0)y+=1920;const x=p.x+Math.sin(t*.7+p.ph)*18;
+  const a=(.35+.65*Math.max(0,Math.sin(t*p.f+p.ph)))*(p.big?.5:.9);const r=p.big?p.r*4:p.r;
+  const rg=cx.createRadialGradient(x,y,0,x,y,r*3);rg.addColorStop(0,`rgba(255,225,150,${a})`);rg.addColorStop(1,'rgba(255,200,100,0)');
+  cx.fillStyle=rg;cx.beginPath();cx.arc(x,y,r*3,0,6.283);cx.fill();}
+}
+window.render=function(t){
+ bg(t);
+ // S1 logo reveal 0-3.2 ; logo returns S6
+ let lo=0,lsc=1,lty=0,lb=0;
+ if(t<3.4){const p=eo((t-.15)/1.4);lo=p*(1-eio((t-3.0)/.4));lsc=.82+.18*back((t-.15)/1.4);lb=(1-p)*14;}
+ if(t>=12.6){const p=eo((t-12.8)/.9);lo=p;lsc=.62+.08*back((t-12.8)/.9);lty=-120;lb=(1-p)*10;}
+ set('logo',lo,lty,lsc*(1+.015*Math.sin(t*2)),lb);
+ set('name',win(t,1.0,3.0,.7,.4),(1-eo((t-1.0)/.7))*40);
+ set('tag',win(t,1.4,3.0,.7,.4),(1-eo((t-1.4)/.7))*30);
+ set('k1',win(t,1.9,3.0,.5,.4),0,.9+.1*back((t-1.9)/.5));
+ $('flash').style.opacity=Math.max(0,.9*(1-(t-3.2)/.5))*(t>=3.2?1:0)+Math.max(0,.6*(1-(t-12.8)/.6))*(t>=12.8?1:0);
+ // S2 3.2-6
+ set('s2a',win(t,3.3,5.8,.45,.35),(1-eo((t-3.3)/.45))*80,1,(1-eo((t-3.3)/.45))*12);
+ set('s2b',win(t,3.6,5.8,.55,.35),0,.6+.4*back((t-3.6)/.55)+.02*Math.sin(t*5)*(t>4.2?1:0));
+ set('s2c',win(t,4.3,5.8,.6,.35),(1-eo((t-4.3)/.6))*40);
+ // S3 6-8.6
+ set('s3t',win(t,6.05,8.4,.5,.35),(1-eo((t-6.05)/.5))*50);
+ set('s3l',t<8.8?1-eio((t-8.4)/.35):0);
+ ['r1','r2','r3','r4'].forEach((r,i)=>{const a=6.4+i*.35;const s=$(r).style;s.opacity=eo((t-a)/.4);s.transform=`translateX(${(1-eo((t-a)/.45))*-120}px)`});
+ // S4 8.6-10.8 cert
+ {const a=8.65,p=eo((t-a)/.7);const o=p*(1-eio((t-10.6)/.35));const s=$('cert').style;
+  s.opacity=o;s.transform=`perspective(1600px) rotateY(${(1-p)*-35+Math.sin(t*1.2)*4}deg) rotateX(${(1-p)*10}deg) scale(${.85+.15*p+(t-a)*.012})`;}
+ set('s4t',win(t,9.1,10.6,.5,.35),(1-eo((t-9.1)/.5))*50);
+ // S5 10.8-12.8
+ set('s5a',win(t,10.85,12.6,.4,.3),(1-eo((t-10.85)/.4))*40);
+ {const p=eo((t-11.05)/.8);const v=(49.9*p);set('s5b',win(t,11.05,12.6,.35,.3),0,.85+.15*back((t-11.05)/.5));
+  $('s5b').textContent='R$ '+v.toFixed(2).replace('.',',');}
+ set('s5c',win(t,11.6,12.6,.5,.3),(1-eo((t-11.6)/.5))*30);
+ // S6 12.8-15.5
+ set('s6a',win(t,13.2,99,.6),(1-eo((t-13.2)/.6))*60);
+ set('s6b',win(t,13.6,99,.6),0,.8+.2*back((t-13.6)/.6)+(t>14.3?.015*Math.sin((t-14.3)*6):0));
+ set('s6c',win(t,14.1,99,.6)*(.75+.25*Math.sin(t*4)));
+ // global fade out
+ document.body.style.opacity=1-cl((t-15.1)/.4)*0.0;
+};
+render(0);
+</script></body></html>

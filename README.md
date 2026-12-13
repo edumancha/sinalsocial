@@ -1,7 +1,31 @@
 # sinalsocial
 
-Material de postagem do Instagram @sinalsoftware: artes, vídeos e legendas por semana.
-As imagens deste repositório são usadas como links públicos para publicação via Windsor.ai.
+Material de postagem de Instagram dos projetos e clientes da Sinal Software: artes, vídeos e legendas.
+Os arquivos deste repositório são usados como links públicos para publicação via Windsor.ai.
 
-- `2026-12-semana1/` — semana de 14 a 18/12/2026
-- `_fonte/` — scripts e logos usados para gerar as artes
+## Estrutura
+
+Uma pasta por perfil, com o mesmo nome do @ do Instagram:
+
+```
+<perfil>/
+  <aaaa-mm>-<tema ou semana>/   artes, vídeos e legenda (.md) de cada leva de posts
+  _fonte/                       scripts, logos e arquivos usados para gerar as artes
+```
+
+## Perfis
+
+- `sinalsoftware/`: @sinalsoftware
+  - `2026-12-semana1/`: semana de 14 a 18/12/2026
+- `sinalcursosonline/`: @sinalcursosonline
+  - `2026-12-lancamento/`: Reel de lançamento oficial
+  - `2026-12-cupom-lancamento/`: post e story do cupom LANCASINAL10
+  - `2026-12-plano-inicial/`: artes e legendas dos primeiros posts do feed
+
+## Link público de um arquivo
+
+```
+https://raw.githubusercontent.com/edumancha/sinalsocial/main/<perfil>/<pasta>/<arquivo>
+```
+
+Use nomes de arquivo sem espaços nem acentos para as mídias (o link fica mais simples).
