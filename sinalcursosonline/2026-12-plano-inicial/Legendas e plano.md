@@ -18,14 +18,14 @@ Cursos · Como funciona · Certificado · Dúvidas · Depoimentos
 
 - 01 Reel lançamento: publicado em 13/12
 - 02 Como funciona: publicado em 13/12
-- 03 Certificado: seg 14/12
-- 04 Áreas: ter 15/12
-- 05 Preço: qua 16/12
-- 06 Curso livre: qui 17/12
-- 07 Personal Organizer: sex 18/12
-- 08 FAQ: sáb 19/12
-- 09 Comece hoje: dom 20/12
-- A partir de 22/12: um post a cada 2 dias (conteúdo novo)
+- 03 Certificado: publicado em 13/12
+- 04 Áreas: seg 14/12
+- 05 Preço: ter 15/12
+- 06 Curso livre: qua 16/12
+- 07 Personal Organizer: qui 17/12
+- 08 FAQ: sex 18/12
+- 09 Comece hoje: sáb 19/12
+- A partir de 21/12: um post a cada 2 dias (conteúdo novo)
 
 ---
 
