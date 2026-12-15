@@ -22,6 +22,9 @@ Uma pasta por perfil, com o mesmo nome do @ do Instagram:
   - `2026-12-cupom-lancamento/`: post e story do cupom LANCASINAL10
   - `2026-12-plano-inicial/`: artes e legendas dos primeiros posts do feed
 
+- `minhasafraapp/`: @minhasafraapp (cliente Minha Safra App)
+  - `2026-12-lancamento/`: carrossel, posts e story da retomada do perfil (dez/2026)
+
 ## Link público de um arquivo
 
 ```

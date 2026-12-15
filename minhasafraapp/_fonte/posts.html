@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+:root{--verde:#1E3A2A;--verde2:#2D5A3D;--folha:#7CB342;--maca:#D62839;--creme:#F7F2E8;--terra:#8A5A3B}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#999;font-family:'Montserrat','Poppins',sans-serif}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;margin:20px;display:flex;flex-direction:column;padding:90px 86px}
+.story{height:1920px}
+.dark{background:var(--verde);color:var(--creme)}
+.light{background:var(--creme);color:var(--verde)}
+.brand{position:absolute;left:86px;bottom:56px;display:flex;align-items:center;gap:16px;font-weight:800;font-size:30px;letter-spacing:.5px}
+.brand small{display:block;font-weight:500;font-size:20px;opacity:.75;letter-spacing:2px}
+.pg{position:absolute;right:86px;bottom:78px;font-weight:700;font-size:26px;opacity:.6}
+.tag{display:inline-block;font-weight:700;font-size:26px;letter-spacing:4px;text-transform:uppercase;color:var(--folha);margin-bottom:34px}
+h1{font-weight:900;font-size:92px;line-height:1.02;letter-spacing:-2px}
+h2{font-weight:900;font-size:74px;line-height:1.05;letter-spacing:-1.5px}
+p{font-size:36px;line-height:1.4;font-weight:500}
+.red{color:var(--maca)} .leaf{color:var(--folha)}
+.list{margin-top:56px;display:flex;flex-direction:column;gap:30px}
+.item{display:flex;gap:28px;align-items:flex-start;font-size:38px;font-weight:600;line-height:1.3}
+.x{flex:0 0 58px;height:58px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:32px;color:#fff}
+.card{background:#fff;border-radius:28px;padding:40px 44px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.dark .card{background:var(--verde2);box-shadow:none}
+.mods{display:flex;flex-direction:column;gap:36px;margin-top:80px}
+.mod{display:flex;gap:32px;align-items:center}
+.ico{flex:0 0 100px;height:100px;border-radius:24px;background:var(--folha);display:grid;place-items:center}
+.mod b{font-size:46px;font-weight:800;display:block}
+.mod span{font-size:33px;opacity:.85;font-weight:500}
+.btn{display:inline-block;background:var(--maca);color:#fff;font-weight:800;font-size:40px;padding:30px 48px;border-radius:999px}
+.bigapple{position:absolute}
+.hill{position:absolute;left:-10%;width:120%;border-radius:50% 50% 0 0}
+.phone{width:330px;height:640px;border-radius:48px;background:#111;padding:16px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.screen{width:100%;height:100%;border-radius:36px;background:var(--creme);padding:34px 24px;display:flex;flex-direction:column;gap:18px;color:var(--verde)}
+.bar{height:22px;border-radius:11px;background:#dfe7d6}
+.kpi{border-radius:18px;padding:18px;background:#fff;font-weight:800;font-size:22px}
+.kpi i{display:block;font-style:normal;font-weight:600;font-size:15px;opacity:.6}
+</style></head><body>
+
+<!-- APPLE SVG reutilizável -->
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="apple" viewBox="0 0 100 110"><path d="M50 30c-6-8-30-14-40 6-9 18 2 50 18 62 8 6 14 4 22 0 8 4 14 6 22 0 16-12 27-44 18-62-10-20-34-14-40-6z" fill="currentColor"/><path d="M50 30c0-10 3-18 10-24" stroke="#5B3A1E" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M56 16c10-10 24-10 30-4-8 8-20 10-30 4z" fill="#7CB342"/></symbol>
+</defs></svg>
+
+<!-- ============ POST 1 – CARROSSEL ============ -->
+<div class="s dark" id="p1-1">
+  <svg class="bigapple" style="right:-160px;top:40px;width:560px;height:620px;color:var(--maca);opacity:.95"><use href="#apple"/></svg>
+  <div style="margin-top:auto;margin-bottom:180px;max-width:820px;position:relative">
+    <div class="tag">Gestão de pomares</div>
+    <h1>Sua safra de maçã ainda é controlada no <span class="leaf">caderno</span>?</h1>
+    <p style="margin-top:36px;opacity:.85">Arraste para o lado →</p>
+  </div>
+  <div class="brand"><img src="logo.png" style="width:96px;height:96px;border-radius:20px;box-shadow:0 4px 14px rgba(0,0,0,.25)"><div>Minha Safra App<small>SÃO JOAQUIM · SC</small></div></div>
+  <div class="pg">1/5</div>
+</div>
+
+<div class="s light" id="p1-2">
+  <div class="tag" style="color:var(--maca)">O problema</div>
+  <h2>Quando a gestão fica espalhada, a safra cobra a conta.</h2>
+  <div class="list">
+    <div class="item"><div class="x" style="background:var(--maca)">✕</div>Anotações em cadernos, planilhas e no WhatsApp</div>
+    <div class="item"><div class="x" style="background:var(--maca)">✕</div>Custos que só aparecem no fim da safra</div>
+    <div class="item"><div class="x" style="background:var(--maca)">✕</div>Insumos acabando sem ninguém perceber</div>
+    <div class="item"><div class="x" style="background:var(--maca)">✕</div>Decisões tomadas “no olho”, sem números</div>
+  </div>
+  <div class="brand"><img src="logo.png" style="width:96px;height:96px;border-radius:20px;box-shadow:0 4px 14px rgba(0,0,0,.25)"><div>Minha Safra App<small>SÃO JOAQUIM · SC</small></div></div>
+  <div class="pg">2/5</div>
+</div>
+
+<div class="s dark" id="p1-3">
+  <div class="tag">A solução</div>
+  <h2>Tudo do seu pomar em <span class="leaf">um só lugar</span>.</h2>
+  <div class="mods">
+    <div class="mod card"><div class="ico"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#1E3A2A" stroke-width="2.4" stroke-linecap="round"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><div><b>Gestão Financeira</b><span>Receitas, despesas e custos da safra</span></div></div>
+    <div class="mod card"><div class="ico"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#1E3A2A" stroke-width="2.4" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M8 14h3M8 17h6"/></svg></div><div><b>Gestão Operacional</b><span>A rotina do pomar organizada</span></div></div>
+    <div class="mod card"><div class="ico"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#1E3A2A" stroke-width="2.4" stroke-linejoin="round"><path d="M3 8l9-5 9 5v9l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v9"/></svg></div><div><b>Controle de Estoque</b><span>Insumos sob controle, sem surpresas</span></div></div>
+  </div>
+  <div class="brand"><img src="logo.png" style="width:96px;height:96px;border-radius:20px;box-shadow:0 4px 14px rgba(0,0,0,.25)"><div>Minha Safra App<small>SÃO JOAQUIM · SC</small></div></div>
+  <div class="pg">3/5</div>
+</div>
+
+<div class="s light" id="p1-4">
+  <div class="tag" style="color:var(--verde2)">Na palma da mão</div>
+  <h2>Do pomar ao escritório.<br><span class="red">A qualquer hora.</span></h2>
+  <p style="margin-top:30px;max-width:860px">Acompanhe sua safra pelo celular ou computador, de qualquer lugar — mesmo quando você não está na propriedade.</p>
+  <div style="display:flex;justify-content:center;margin-top:50px">
+    <div class="phone" style="height:560px"><div class="screen">
+      <div style="font-weight:900;font-size:24px">Safra 2026/27 🍎</div>
+      <div class="kpi"><i>Despesas do mês</i>R$ ••••••</div>
+      <div class="kpi"><i>Estoque de insumos</i>Atualizado</div>
+      <div class="kpi"><i>Atividades da semana</i>Em dia ✔</div>
+      <div class="bar" style="width:90%"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:80%"></div>
+    </div></div>
+  </div>
+  <div class="brand"><img src="logo.png" style="width:96px;height:96px;border-radius:20px;box-shadow:0 4px 14px rgba(0,0,0,.25)"><div>Minha Safra App<small>SÃO JOAQUIM · SC</small></div></div>
+  <div class="pg">4/5</div>
+</div>
+
+<div class="s dark" id="p1-5" style="justify-content:center;align-items:center;text-align:center">
+  <img src="logo.png" style="width:240px;height:240px;border-radius:40px;margin-bottom:50px;box-shadow:0 16px 40px rgba(0,0,0,.4)">
+  <h2>Prepare a próxima safra com <span class="leaf">controle de verdade</span>.</h2>
+  <p style="margin:30px 0 20px;opacity:.85">Minha Safra App · Maçã 2026/2027</p>
+  <div style="background:var(--folha);color:var(--verde);font-weight:900;font-size:44px;padding:18px 40px;border-radius:18px;margin-bottom:50px">Anuidade em até 12x</div>
+  <div class="btn">Fale com a gente no WhatsApp</div>
+  <p style="margin-top:34px;font-weight:700">(49) 9 9197-0404 · link na bio</p>
+  <div class="pg">5/5</div>
+</div>
+
+<!-- ============ POST 2 – IMAGEM ÚNICA (APRESENTAÇÃO) ============ -->
+<div class="s dark" id="p2" style="padding-bottom:0">
+  <img src="logo.png" style="position:absolute;right:86px;top:80px;width:130px;height:130px;border-radius:26px;box-shadow:0 8px 24px rgba(0,0,0,.35)">
+  <div class="tag">Aplicativo para gestão de safras</div>
+  <h1 style="font-size:104px;max-width:780px">Controle da safra.<br><span class="leaf">Na palma das mãos.</span></h1>
+  <p style="margin-top:34px;max-width:600px;opacity:.9">Do plantio à comercialização: financeiro, operacional e estoque do seu pomar de maçã em um só app.</p>
+  <div class="hill" style="height:520px;bottom:-200px;background:var(--verde2)"></div>
+  <div class="hill" style="height:420px;bottom:-240px;background:#3E7A4F;left:-30%"></div>
+  <svg class="bigapple" style="left:120px;bottom:150px;width:170px;height:190px;color:var(--maca)"><use href="#apple"/></svg>
+  <svg class="bigapple" style="left:330px;bottom:120px;width:120px;height:135px;color:#E04A57"><use href="#apple"/></svg>
+  <div style="position:absolute;right:90px;bottom:60px;transform:rotate(6deg)"><div class="phone" style="width:270px;height:500px"><div class="screen">
+      <div style="font-weight:900;font-size:22px">Minha Safra 🍎</div>
+      <div class="kpi"><i>Financeiro</i>Em dia</div><div class="kpi"><i>Operacional</i>3 tarefas</div><div class="kpi"><i>Estoque</i>OK</div>
+      <div class="bar" style="width:85%"></div><div class="bar" style="width:60%"></div>
+  </div></div></div>
+</div>
+
+<!-- ============ POST 3 – IMAGEM ÚNICA (PERGUNTA / DOR) ============ -->
+<div class="s light" id="p3" style="justify-content:center">
+  <svg class="bigapple" style="right:-80px;top:-60px;width:420px;height:460px;color:var(--maca);opacity:.12"><use href="#apple"/></svg>
+  <div class="tag" style="color:var(--maca)">Pergunta rápida</div>
+  <h1 style="font-size:96px">Quanto custou, <span class="red">de verdade</span>, a sua última safra?</h1>
+  <div class="card" style="margin-top:60px">
+    <p>Adubo, defensivos, mão de obra, combustível, manutenção… Se a resposta demora ou depende de juntar papéis, é hora de organizar a gestão do pomar.</p>
+  </div>
+  <p style="margin-top:46px;font-weight:800">🍎 Minha Safra App: seus custos registrados ao longo da safra, não só no fim dela.</p>
+  <div class="brand"><img src="logo.png" style="width:96px;height:96px;border-radius:20px;box-shadow:0 4px 14px rgba(0,0,0,.25)"><div>Minha Safra App<small>SÃO JOAQUIM · SC</small></div></div>
+</div>
+
+<!-- ============ POST 4 – STORY ============ -->
+<div class="s dark story" id="p4" style="justify-content:center;text-align:center;align-items:center">
+  <div class="tag">Feito na Serra Catarinense</div>
+  <h1 style="font-size:100px">Por quem conhece<br>a rotina do <span class="red">pomar</span>.</h1>
+  <img src="logo.png" style="width:300px;height:300px;border-radius:48px;margin:80px 0;box-shadow:0 16px 40px rgba(0,0,0,.4)">
+  <p style="max-width:820px">O Minha Safra App nasceu em São Joaquim para ajudar o produtor de maçã a ter controle e tranquilidade na gestão da safra.</p>
+  <div style="margin-top:70px;background:var(--folha);color:var(--verde);font-weight:900;font-size:50px;padding:22px 48px;border-radius:20px">Anuidade em até 12x</div>
+  <div class="btn" style="margin-top:50px">Quero conhecer</div>
+</div>
+
+</body></html>
