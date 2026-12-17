@@ -69,26 +69,38 @@ OUTRO = f"""<html><head><meta charset="utf-8"><style>{css(4.0)}</style></head><b
 <div class="up" style="margin-top:50px;animation-delay:.9s"><span class="btn">Chame no WhatsApp · link na bio</span></div>
 </div></body></html>"""
 
-os.makedirs(f"{D}/reel", exist_ok=True)
-only = [int(a) for a in sys.argv[1:] if a.isdigit()]
-preview = "--preview" in sys.argv
-with sync_playwright() as pw:
-    b = pw.chromium.launch(); pg = b.new_page(viewport={"width":1080,"height":1920})
-    for i, (dur, body, st) in enumerate(SCENES):
-        if only and i not in only: continue
-        html = OUTRO if body is None else doc(body, dur, st)
-        pg.set_content(html, wait_until="load"); pg.wait_for_timeout(200)
-        n = round(dur * FPS)
-        def at(t):
-            pg.evaluate(f"document.getAnimations().forEach(a=>{{a.pause();a.currentTime={t*1000}}})")
-            return pg.screenshot(type="jpeg", quality=92)
-        if preview:
-            open(f"{D}/reel/prev_{i}.jpg","wb").write(at(dur*0.6)); continue
-        tmp = f"{D}/reel/s{i}.tmp.mp4"
-        ff = subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","image2pipe","-framerate",str(FPS),"-c:v","mjpeg","-i","-",
-            "-c:v","libx264","-preset","veryfast","-crf","18","-pix_fmt","yuv420p","-r",str(FPS),tmp], stdin=subprocess.PIPE)
-        for f in range(n): ff.stdin.write(at(f / FPS))
-        ff.stdin.close()
-        if ff.wait() == 0: os.replace(tmp, f"{D}/reel/s{i}.mp4")
-        print("scene", i, "ok", flush=True)
-    b.close()
+def render_reel(scenes, outro_html, workdir, out_mp4, only=(), preview=False, fade_in_first=True):
+    os.makedirs(workdir, exist_ok=True)
+    with sync_playwright() as pw:
+        b = pw.chromium.launch(); pg = b.new_page(viewport={"width":1080,"height":1920})
+        for i, (dur, body, st) in enumerate(scenes):
+            if only and i not in only: continue
+            html = outro_html if body is None else doc(body, dur, st)
+            if i == 0 and not fade_in_first:
+                html = html.replace('<div class="scene">', '<div class="scene" style="animation:none;opacity:1">', 1)
+            pg.set_content(html, wait_until="load"); pg.wait_for_timeout(200)
+            n = round(dur * FPS)
+            def at(t):
+                pg.evaluate(f"document.getAnimations().forEach(a=>{{a.pause();a.currentTime={t*1000}}})")
+                return pg.screenshot(type="jpeg", quality=92)
+            if preview:
+                open(f"{workdir}/prev_{i}.jpg","wb").write(at(dur*0.6))
+                if i == 0: open(f"{workdir}/prev_0_first.jpg","wb").write(at(0))
+                continue
+            tmp = f"{workdir}/s{i}.tmp.mp4"
+            ff = subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","image2pipe","-framerate",str(FPS),"-c:v","mjpeg","-i","-",
+                "-c:v","libx264","-preset","veryfast","-crf","18","-pix_fmt","yuv420p","-r",str(FPS),tmp], stdin=subprocess.PIPE)
+            for f in range(n): ff.stdin.write(at(f / FPS))
+            ff.stdin.close()
+            if ff.wait() == 0: os.replace(tmp, f"{workdir}/s{i}.mp4")
+        b.close()
+    if preview: return
+    with open(f"{workdir}/list.txt","w") as fl:
+        for i in range(len(scenes)): fl.write(f"file 's{i}.mp4'\n")
+    subprocess.run(["ffmpeg","-y","-loglevel","error","-f","concat","-i",f"{workdir}/list.txt","-f","lavfi","-i","anullsrc=r=44100:cl=stereo",
+        "-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-shortest",out_mp4+".tmp.mp4"], check=True)
+    os.replace(out_mp4+".tmp.mp4", out_mp4)
+
+if __name__ == "__main__":
+    only = [int(a) for a in sys.argv[1:] if a.isdigit()]
+    render_reel(SCENES, OUTRO, f"{D}/reel", f"{D}/out/reel_processo.mp4", only, "--preview" in sys.argv)

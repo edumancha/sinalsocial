@@ -17,6 +17,7 @@ Uma pasta por perfil, com o mesmo nome do @ do Instagram:
 
 - `sinalsoftware/`: @sinalsoftware
   - `2026-12-semana1/`: semana de 14 a 18/12/2026
+  - `2026-12-semana2/`: semana de 18 a 23/12/2026
 - `sinalcursosonline/`: @sinalcursosonline
   - `2026-12-lancamento/`: Reel de lançamento oficial
   - `2026-12-cupom-lancamento/`: post e story do cupom LANCASINAL10

@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 
 D = os.path.dirname(os.path.abspath(__file__))
 def b64(p): return "data:image/png;base64," + base64.b64encode(open(os.path.join(D, p), "rb").read()).decode()
-MARK, WORD, LOGOH = b64("mark.png"), b64("wordmark.png"), b64("logo_h_c.png")
+MARK, LOGOH = b64("mark.png"), b64("logo_h_c.png")
 
 GOLD = "linear-gradient(90deg,#8a5420 0%,#e2a93a 25%,#fce3a8 50%,#f6be3c 72%,#9a6226 100%)"
 
@@ -36,7 +36,7 @@ li:before{{content:'';position:absolute;left:0;top:10px;width:30px;height:30px;b
 """
 
 def page(body, n, total, swipe=True):
-    foot_r = '<span class="swipe">ARRASTE →</span>' if swipe else f'<span class="pg">{n}/{total}</span>'
+    foot_r = '<span class="swipe">ARRASTE →</span>' if swipe else ('' if total == 1 else f'<span class="pg">{n}/{total}</span>')
     return f"""<html><head><meta charset="utf-8"><style>{CSS}</style></head><body>
 <div class="bg"></div>
 <div class="tri" style="--s:60px;right:120px;top:70px"></div><div class="tri" style="--s:30px;right:60px;top:180px"></div>
@@ -108,6 +108,18 @@ def render(slides, prefix):
             pg.screenshot(path=f"{D}/out/{prefix}_{i:02d}.jpg", type="jpeg", quality=92)
         b.close()
 
-os.makedirs(f"{D}/out", exist_ok=True)
-render(C1, "c1_sinais"); render(C2, "c2_delivery")
-print("ok")
+def render_to(slides, outdir, prefix):
+    os.makedirs(outdir, exist_ok=True)
+    with sync_playwright() as pw:
+        b = pw.chromium.launch(); pg = b.new_page(viewport={"width":1080,"height":1350})
+        n = len(slides)
+        for i, s in enumerate(slides, 1):
+            pg.set_content(page(s, i, n, swipe=(i == 1 and n > 1)), wait_until="load")
+            pg.wait_for_timeout(150)
+            pg.screenshot(path=f"{outdir}/{prefix}_{i:02d}.jpg" if n > 1 else f"{outdir}/{prefix}.jpg", type="jpeg", quality=92)
+        b.close()
+
+if __name__ == "__main__":
+    os.makedirs(f"{D}/out", exist_ok=True)
+    render(C1, "c1_sinais"); render(C2, "c2_delivery")
+    print("ok")
