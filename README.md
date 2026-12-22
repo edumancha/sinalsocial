@@ -25,6 +25,7 @@ Uma pasta por perfil, com o mesmo nome do @ do Instagram:
 
 - `minhasafraapp/`: @minhasafraapp (cliente Minha Safra App)
   - `2026-12-lancamento/`: carrossel, posts e story da retomada do perfil (dez/2026)
+  - `stories/`: stories reutilizáveis (ex.: bom dia de terça e sexta, às 8h)
 
 - `projeteconsorcio.investimento/`: @projeteconsorcio.investimento (parceiro Projete Consórcio, Criciúma/SC)
   - `2026-12-lancamento/`: primeiros posts do feed e post de Natal (dez/2026)
