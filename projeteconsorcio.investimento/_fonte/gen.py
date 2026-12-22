@@ -234,6 +234,10 @@ captions = {
     "P09-natal.dc.html": "LEGENDA 09 (Natal, 24/12 às 12h)\nFeliz Natal! 🎄✨\nQue a sua casa se encha de paz, saúde e alegria nesta data tão especial.\nObrigado a cada cliente e parceiro que confiou na Projete em 2026. Em 2027, seguimos juntos projetando o seu futuro com sabedoria.\nBoas festas!\nEquipe Projete\n#feliznatal #natal2026 #boasfestas #criciuma #criciumasc #projeteconsorcio",
     "P08-contemplado.dc.html": "LEGENDA 08 (modelo para cada contemplação)\nMais um sonho realizado! 🎉 Parabéns, [NOME]! Contemplado(a) com a carta de [VALOR] para conquistar [O BEM].\nObrigado pela confiança na Projete. O próximo pode ser você!\n(Pedir autorização do cliente antes de postar foto e nome.)\n" + TAGS,
 }
+def _fmt(c):
+    ls = c.split("\n")
+    return ls[0] + "\n\n" + "\n\n".join(ls[1:]).replace("Boas festas!\n\nEquipe Projete", "Boas festas!\nEquipe Projete")
+captions = {k: _fmt(v) for k, v in captions.items()}
 W, H, GX = 1080, 1350, 80
 boards, notes, order = {}, {}, []
 for i, (f, t) in enumerate(boards_list):
