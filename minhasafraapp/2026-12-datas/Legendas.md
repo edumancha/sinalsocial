@@ -12,6 +12,12 @@ Um abraço da equipe Minha Safra App, aqui de São Joaquim. ❤️
 
 ---
 
+## Sexta, 25/12, 8h: story de Natal (story_natal_2026.jpg)
+
+Sem legenda (story).
+
+---
+
 ## Quinta, 31/12, 18h: story de Ano Novo (story_ano_novo_2027.jpg)
 
 Sem legenda (story).
