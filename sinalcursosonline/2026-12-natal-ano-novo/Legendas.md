@@ -1,0 +1,91 @@
+# @sinalcursosonline: Natal e Ano Novo (22/12/2026 a 05/01/2027)
+
+Status: aguardando aprovação. Horário: 19h.
+
+| Data | Post | Arquivos |
+|---|---|---|
+| ter 22/12 | Carrossel "5 dicas para concluir seu curso" | 01_dicas_1 a 6 |
+| qui 24/12 | Post de Natal | 02_natal |
+| sáb 26/12 | Reel "Certificado em 4 passos" | reel_4passos.mp4 |
+| seg 28/12 | Carrossel "Professor, prepare-se para 2027" | 03_professor_1 a 5 |
+| qua 30/12 | Carrossel "Mito ou verdade?" | 04_mitos_1 a 5 |
+| sex 01/01 | Post de Ano Novo | 05_ano-novo |
+| dom 03/01 | Reel (a definir) | |
+| ter 05/01 | Post enquete "Qual seu primeiro curso de 2027?" | 06_enquete |
+
+## 22/12: 5 dicas
+Começou um curso e quer chegar até o certificado? 🎯
+
+Salve estas 5 dicas:
+1️⃣ Defina um horário fixo
+2️⃣ Estude em blocos curtos
+3️⃣ Use a apostila em PDF
+4️⃣ Acompanhe seu progresso
+5️⃣ Não tema a avaliação
+
+Qual delas você já usa? Conta nos comentários 👇
+
+#dicasdeestudo #estudeonline #cursosonline #cursoslivres #sinalcursosonline
+
+## 24/12: Natal
+Feliz Natal! 🎄✨
+
+Que o novo ano traga conquistas, aprendizados e novos começos. Obrigado por fazer parte do primeiro capítulo da Sinal Cursos Online.
+
+Boas festas! 💛
+Equipe Sinal Cursos Online
+
+#feliznatal #natal2026 #boasfestas #sinalcursosonline
+
+## 26/12: Reel 4 passos
+Certificado sem sair de casa? Em 4 passos. 👇
+
+1️⃣ Escolha seu curso
+2️⃣ Estude pelo celular
+3️⃣ Faça a avaliação
+4️⃣ Receba seu certificado com QR Code
+
+Cursos a partir de R$ 49,90. Link na bio!
+
+#cursosonline #cursoscomcertificado #cursoslivres #estudeemcasa #sinalcursosonline
+
+## 28/12: Professor
+Professor, 2027 está chegando! 📚
+
+Para chegar às seleções (como ACT e concursos) com os títulos em dia:
+✅ Leia o edital com atenção
+✅ Escolha cursos da sua área
+✅ Guarde certificados verificáveis
+✅ Não deixe para a última hora
+
+Marque um colega professor que precisa ver isso! 👇
+
+#professor #ACT #processoseletivo #formacaocontinuada #educacao #sinalcursosonline
+
+## 30/12: Mito ou verdade
+Mito ou verdade? 🤔 Arraste e confira!
+
+Curso livre é educação não formal, tem certificado e dá para fazer pelo celular. E serve tanto para quem já atua na área quanto para quem quer começar algo novo.
+
+Acertou todas? Comenta aqui 👇
+
+#cursoslivres #mitoouverdade #cursosonline #sinalcursosonline
+
+## 01/01: Ano Novo
+Feliz 2027! 🥂✨
+
+Ano novo, conhecimento novo. Que este seja o ano de tirar seus planos do papel, e conte com a gente nessa jornada.
+
+#feliz2027 #anonovo #metas2027 #sinalcursosonline
+
+## 05/01: Enquete
+Qual será o seu primeiro curso de 2027? 👇
+
+A) Educação
+B) Saúde
+C) Gestão
+D) Serviços (Personal Organizer e mais)
+
+Responda com a letra nos comentários! Link na bio para ver todos os cursos.
+
+#metas2027 #cursosonline #cursoscomcertificado #sinalcursosonline

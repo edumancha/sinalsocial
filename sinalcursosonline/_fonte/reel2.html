@@ -1,0 +1,99 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#050505;font-family:'Inter',sans-serif}
+#bg{position:absolute;inset:0}
+.el{position:absolute;left:0;right:0;text-align:center;will-change:transform,opacity}
+.gold{background:linear-gradient(180deg,#fff0bf 0%,#f0c867 40%,#b5832a 100%);-webkit-background-clip:text;color:transparent}
+.mont{font-family:'Montserrat'}
+.logo{position:absolute;left:50%;width:560px;height:545px;margin-left:-280px;mix-blend-mode:lighten;-webkit-mask:radial-gradient(circle,#000 54%,transparent 71%)}
+.kick{display:inline-block;font-weight:700;font-size:34px;letter-spacing:10px;color:#f0c867;border:2px solid rgba(240,200,103,.7);padding:18px 38px;border-radius:60px;background:rgba(240,200,103,.06)}
+.row{display:flex;align-items:center;gap:30px;margin:0 auto 46px;width:860px;text-align:left;font-size:46px;color:#f1ead9;font-weight:500;line-height:1.25}
+.ck{flex:none;width:74px;height:74px;border-radius:50%;background:linear-gradient(180deg,#f8dc8d,#c58f2a);color:#111;font-size:44px;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 0 40px rgba(240,190,80,.45)}
+.pill{display:inline-block;background:linear-gradient(180deg,#f8dc8d,#c58f2a);color:#111;font-family:'Montserrat';font-weight:800;font-size:46px;padding:30px 60px;border-radius:80px;box-shadow:0 14px 70px rgba(240,180,60,.45)}
+</style></head><body>
+<canvas id="bg" width="1080" height="1920"></canvas>
+<div id="flash" style="position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(255,225,150,.5),transparent 60%);opacity:0"></div>
+<div class="sc" data-a="0" data-b="2.6">
+ <div class="el it mont" data-d="0" style="top:660px;font-weight:900;font-size:104px;color:#fff;line-height:1.08;letter-spacing:-2px">Certificado<br><span class="gold">sem sair<br>de casa?</span></div>
+ <div class="el it" data-d=".7" style="top:1100px;font-size:50px;color:#e6dcc4">Veja como é simples 👇</div>
+</div>
+<div class="sc" data-a="2.6" data-b="5.0">
+ <div class="el it mont gold" data-d="0" style="top:560px;font-weight:900;font-size:220px;line-height:1">01</div>
+ <div class="el it" data-d=".15" style="top:830px;font-size:130px">📚</div>
+ <div class="el it mont" data-d=".3" style="top:1010px;font-weight:800;font-size:96px;color:#fff">Escolha seu curso</div>
+ <div class="el it" data-d=".5" style="top:1140px;font-size:46px;color:#e6dcc4">Cursos livres de <b style="color:#f3d27e">60h a 200h</b></div>
+</div>
+<div class="sc" data-a="5.0" data-b="7.4">
+ <div class="el it mont gold" data-d="0" style="top:560px;font-weight:900;font-size:220px;line-height:1">02</div>
+ <div class="el it" data-d=".15" style="top:830px;font-size:130px">📱</div>
+ <div class="el it mont" data-d=".3" style="top:1010px;font-weight:800;font-size:96px;color:#fff">Estude pelo celular</div>
+ <div class="el it" data-d=".5" style="top:1140px;font-size:46px;color:#e6dcc4">No seu ritmo, com <b style="color:#f3d27e">apostila em PDF</b></div>
+</div>
+<div class="sc" data-a="7.4" data-b="9.8">
+ <div class="el it mont gold" data-d="0" style="top:560px;font-weight:900;font-size:220px;line-height:1">03</div>
+ <div class="el it" data-d=".15" style="top:830px;font-size:130px">📝</div>
+ <div class="el it mont" data-d=".3" style="top:1010px;font-weight:800;font-size:96px;color:#fff">Faça a avaliação</div>
+ <div class="el it" data-d=".5" style="top:1140px;font-size:46px;color:#e6dcc4"><b style="color:#f3d27e">Tentativas ilimitadas</b> e correção comentada</div>
+</div>
+<div class="sc" data-a="9.8" data-b="12.4">
+ <div class="el it mont gold" data-d="0" style="top:300px;font-weight:900;font-size:150px;line-height:1">04</div>
+ <img class="it" data-d=".15" src="../assets/cert.jpg" style="position:absolute;left:50%;top:500px;width:620px;margin-left:-310px;border-radius:30px;box-shadow:0 40px 120px rgba(0,0,0,.8),0 0 0 3px rgba(240,200,103,.45)">
+ <div class="el it mont" data-d=".35" style="top:1330px;font-weight:800;font-size:88px;color:#fff;line-height:1.1">Receba seu<br><span class="gold">certificado</span></div>
+ <div class="el it" data-d=".55" style="top:1560px;font-size:44px;color:#e6dcc4">Com validação por QR Code</div>
+</div>
+<div class="sc" data-a="12.4" data-b="99">
+ <img class="logo it" data-d="0" src="../assets/logo.png" style="top:330px;width:460px;height:448px;margin-left:-230px">
+ <div class="el it mont" data-d=".3" style="top:840px;font-weight:900;font-size:120px;color:#fff;letter-spacing:-2px">Comece <span class="gold">hoje</span></div>
+ <div class="el it" data-d=".55" style="top:1010px;font-size:52px;color:#e6dcc4">Cursos a partir de <b style="color:#f3d27e">R$ 49,90</b></div>
+ <div class="el it" data-d=".8" style="top:1150px"><span class="pill">sinalcursosonline.com.br</span></div>
+ <div class="el it" data-d="1.1" style="top:1320px;font-size:40px;color:#c9a865;letter-spacing:6px;font-weight:700">LINK NA BIO</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const back=x=>{x=cl(x);const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+// in at a (dur d), out at b (dur e)
+function win(t,a,b,d=.5,e=.4){return eo((t-a)/d)*(1-eio((t-b)/e))}
+function set(id,o,ty=0,sc=1,blur=0){const s=$(id).style;s.opacity=o;s.transform=`translateY(${ty}px) scale(${sc})`;s.filter=blur>0.05?`blur(${blur}px)`:'none'}
+// particles
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const P=[];for(let i=0;i<170;i++)P.push({x:rnd()*1080,y:rnd()*1920,r:.8+rnd()*3.2,v:20+rnd()*70,ph:rnd()*6.28,f:.6+rnd()*2,big:rnd()<.08});
+const cx=$('bg').getContext('2d');
+function bg(t){
+ cx.globalCompositeOperation='source-over';
+ const g=cx.createRadialGradient(540,780,50,540,900,1300);g.addColorStop(0,'#1d150a');g.addColorStop(.55,'#0a0805');g.addColorStop(1,'#030303');
+ cx.fillStyle=g;cx.fillRect(0,0,1080,1920);
+ cx.globalCompositeOperation='lighter';
+ // silk curves
+ for(let k=0;k<3;k++){
+  const ph=t*.35+k*2.1, yb=1450+k*90-Math.sin(t*.3+k)*60;
+  cx.beginPath();
+  for(let x=-50;x<=1130;x+=20){const y=yb-x*.42+Math.sin(x/260+ph)*70;x==-50?cx.moveTo(x,y):cx.lineTo(x,y)}
+  const lg=cx.createLinearGradient(0,0,1080,0);const m=(Math.sin(t*.8+k)+1)/2;
+  lg.addColorStop(0,'rgba(240,190,90,0)');lg.addColorStop(cl(m*.8),`rgba(250,205,110,${.55-k*.15})`);lg.addColorStop(1,'rgba(240,190,90,0)');
+  cx.strokeStyle=lg;cx.lineWidth=k==0?4:2;cx.shadowColor='rgba(255,200,100,.9)';cx.shadowBlur=18;cx.stroke();cx.shadowBlur=0;
+ }
+ // light sweep at transitions
+ for(const ts of [2.6,5.0,7.4,9.8,12.4]){const p=(t-ts)/0.9;if(p>0&&p<1){const x=-400+p*1900;
+  const lg=cx.createLinearGradient(x-260,0,x+260,0);lg.addColorStop(0,'rgba(255,210,120,0)');lg.addColorStop(.5,`rgba(255,215,130,${.22*Math.sin(p*Math.PI)})`);lg.addColorStop(1,'rgba(255,210,120,0)');
+  cx.save();cx.translate(540,960);cx.rotate(-.35);cx.translate(-540,-960);cx.fillStyle=lg;cx.fillRect(x-300,-600,600,3200);cx.restore();}}
+ for(const p of P){let y=(p.y-p.v*t)%1920;if(y<0)y+=1920;const x=p.x+Math.sin(t*.7+p.ph)*18;
+  const a=(.35+.65*Math.max(0,Math.sin(t*p.f+p.ph)))*(p.big?.5:.9);const r=p.big?p.r*4:p.r;
+  const rg=cx.createRadialGradient(x,y,0,x,y,r*3);rg.addColorStop(0,`rgba(255,225,150,${a})`);rg.addColorStop(1,'rgba(255,200,100,0)');
+  cx.fillStyle=rg;cx.beginPath();cx.arc(x,y,r*3,0,6.283);cx.fill();}
+}
+
+const SC=[...document.querySelectorAll('.sc')];
+window.render=function(t){
+ bg(t);
+ $('flash').style.opacity=t>=12.4?Math.max(0,.7*(1-(t-12.4)/.5)):0;
+ for(const sc of SC){const a=+sc.dataset.a,b=+sc.dataset.b;
+  for(const it of sc.querySelectorAll('.it')){const d=+it.dataset.d;const p=eo((t-a-d)/(a==0?.3:.45));
+   const o=p*(1-eio((t-b)/.3));const isImg=it.tagName=='IMG';
+   it.style.opacity=o;
+   const sc2=it.classList.contains('logo')?(.8+.2*back((t-a-d)/.6)):1;
+   it.style.transform=isImg&&!it.classList.contains('logo')?`perspective(1600px) rotateY(${(1-p)*-30}deg) scale(${.88+.12*p})`:`translateY(${(1-p)*60}px) scale(${sc2})`;}}
+};
+render(0);
+</script></body></html>
