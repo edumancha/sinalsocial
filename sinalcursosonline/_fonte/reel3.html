@@ -1,0 +1,134 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#050505;font-family:'Inter',sans-serif}
+#bg{position:absolute;inset:0}
+.el{position:absolute;left:0;right:0;text-align:center;will-change:transform,opacity}
+.gold{background:linear-gradient(180deg,#fff0bf 0%,#f0c867 40%,#b5832a 100%);-webkit-background-clip:text;color:transparent}
+.mont{font-family:'Montserrat'}
+.logo{position:absolute;left:50%;width:560px;height:545px;margin-left:-280px;mix-blend-mode:lighten;-webkit-mask:radial-gradient(circle,#000 54%,transparent 71%)}
+.kick{display:inline-block;font-weight:700;font-size:34px;letter-spacing:10px;color:#f0c867;border:2px solid rgba(240,200,103,.7);padding:18px 38px;border-radius:60px;background:rgba(240,200,103,.06)}
+.row{display:flex;align-items:center;gap:30px;margin:0 auto 46px;width:860px;text-align:left;font-size:46px;color:#f1ead9;font-weight:500;line-height:1.25}
+.ck{flex:none;width:74px;height:74px;border-radius:50%;background:linear-gradient(180deg,#f8dc8d,#c58f2a);color:#111;font-size:44px;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 0 40px rgba(240,190,80,.45)}
+.pill{display:inline-block;background:linear-gradient(180deg,#f8dc8d,#c58f2a);color:#111;font-family:'Montserrat';font-weight:800;font-size:46px;padding:30px 60px;border-radius:80px;box-shadow:0 14px 70px rgba(240,180,60,.45)}
+</style></head><style>
+#ph{position:absolute;left:50%;top:330px;width:640px;height:1180px;margin-left:-320px;border-radius:70px;background:#0d0d0d;border:3px solid rgba(240,200,103,.55);box-shadow:0 50px 140px rgba(0,0,0,.85),0 0 90px rgba(240,190,80,.18);overflow:hidden}
+#scr{position:absolute;inset:22px;border-radius:52px;background:#f6f3ec;overflow:hidden;font-family:Inter}
+.bar{height:96px;background:#e9e4d8;display:flex;align-items:center;padding:0 26px;padding-top:20px}
+.url{flex:1;height:52px;border-radius:26px;background:#fff;display:flex;align-items:center;padding:0 22px;font-size:24px;color:#444}
+.hdr{height:96px;background:#0b0b0b;display:flex;align-items:center;gap:14px;padding:0 28px}
+.hdr img{width:58px;height:56px;mix-blend-mode:lighten;-webkit-mask:radial-gradient(circle,#000 55%,transparent 72%)}
+.hdr span{font-family:Montserrat;font-weight:800;font-size:26px;background:linear-gradient(180deg,#f6dc94,#c99a3a);-webkit-background-clip:text;color:transparent}
+.pg{padding:44px 40px}
+.pg h3{font-family:Montserrat;font-weight:800;font-size:40px;color:#151515}
+.pg p{font-size:24px;color:#666;margin-top:10px}
+.inp{margin-top:34px;height:84px;border-radius:18px;border:3px solid #d4c7a6;background:#fff;display:flex;align-items:center;padding:0 24px;font-family:Montserrat;font-weight:700;font-size:34px;letter-spacing:2px;color:#151515}
+.inp.f{border-color:#c8952f;box-shadow:0 0 0 6px rgba(200,149,47,.18)}
+.cur{display:inline-block;width:3px;height:40px;background:#151515;margin-left:3px}
+.btn2{margin-top:26px;height:84px;border-radius:18px;background:linear-gradient(180deg,#f6d98a,#c8952f);display:flex;align-items:center;justify-content:center;font-family:Montserrat;font-weight:800;font-size:32px;color:#111}
+.spin{width:44px;height:44px;border-radius:50%;border:5px solid rgba(0,0,0,.2);border-top-color:#111}
+.res{margin-top:30px;border-radius:22px;background:#eaf6ec;border:3px solid #47a35a;padding:28px 30px}
+.res .ok{display:flex;align-items:center;gap:16px;font-family:Montserrat;font-weight:900;font-size:36px;color:#1f7a33}
+.res .ok b{width:56px;height:56px;border-radius:50%;background:#2f9a46;color:#fff;display:flex;align-items:center;justify-content:center;font-size:34px}
+.res dl{margin-top:20px;font-size:25px;color:#333;line-height:1.75}
+.res dt{display:inline;color:#777}.res dd{display:inline;font-weight:700;margin:0}
+.tag{position:absolute;left:0;right:0;text-align:center;font-family:Montserrat;font-weight:800;color:#fff}
+</style><body>
+<canvas id="bg" width="1080" height="1920"></canvas>
+<div id="flash" style="position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(255,225,150,.5),transparent 60%);opacity:0"></div>
+<div id="hook" class="el mont" style="top:640px;font-weight:900;font-size:106px;color:#fff;line-height:1.08;letter-spacing:-2px">Seu certificado<br>é <span class="gold">verdadeiro?</span></div>
+<div id="hook2" class="el" style="top:920px;font-size:50px;color:#e6dcc4">Confira em 10 segundos 👇</div>
+<div id="step" class="tag" style="top:150px;font-size:56px"></div>
+<div id="step2" class="el" style="top:236px;font-size:36px;color:#e6dcc4"></div>
+<div id="ph"><div id="scr">
+ <div class="bar"><div class="url">🔒&nbsp; sinalcursosonline.com.br<b id="path" style="color:#111">/validar</b></div></div>
+ <div class="hdr"><img src="../assets/logo.png"><span>Sinal Cursos Online</span></div>
+ <div class="pg"><h3>Validar certificado</h3><p>Digite o código impresso no certificado.</p>
+  <div id="inp" class="inp"><span id="code"></span><span id="cur" class="cur"></span></div>
+  <div id="btn" class="btn2"><span id="btxt">Validar</span><div id="spin" class="spin" style="display:none"></div></div>
+  <div id="res" class="res" style="opacity:0"><div class="ok"><b>✓</b>Certificado válido</div>
+   <dl><dt>Aluno: </dt><dd>Maria S. (exemplo)</dd><br><dt>Curso: </dt><dd>Personal Organizer</dd><br><dt>Carga horária: </dt><dd>60 horas</dd><br><dt>Código: </dt><dd>SCO-8F3K2A</dd></dl></div>
+ </div></div></div>
+<div id="note" class="el" style="top:1540px;font-size:26px;color:#8f8467">Dados ilustrativos</div>
+<img id="lg" class="logo" src="../assets/logo.png" style="top:330px;width:460px;height:448px;margin-left:-230px;opacity:0">
+<div id="c1" class="el mont" style="top:820px;font-weight:900;font-size:96px;color:#fff;line-height:1.1;letter-spacing:-1px">Seguro, rápido<br>e <span class="gold">verificável</span></div>
+<div id="c2" class="el" style="top:1080px"><span class="pill">sinalcursosonline.com.br/validar</span></div>
+<div id="c3" class="el" style="top:1250px;font-size:40px;color:#c9a865;letter-spacing:6px;font-weight:700">LINK NA BIO</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const back=x=>{x=cl(x);const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+// in at a (dur d), out at b (dur e)
+function win(t,a,b,d=.5,e=.4){return eo((t-a)/d)*(1-eio((t-b)/e))}
+function set(id,o,ty=0,sc=1,blur=0){const s=$(id).style;s.opacity=o;s.transform=`translateY(${ty}px) scale(${sc})`;s.filter=blur>0.05?`blur(${blur}px)`:'none'}
+// particles
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const P=[];for(let i=0;i<170;i++)P.push({x:rnd()*1080,y:rnd()*1920,r:.8+rnd()*3.2,v:20+rnd()*70,ph:rnd()*6.28,f:.6+rnd()*2,big:rnd()<.08});
+const cx=$('bg').getContext('2d');
+function bg(t){
+ cx.globalCompositeOperation='source-over';
+ const g=cx.createRadialGradient(540,780,50,540,900,1300);g.addColorStop(0,'#1d150a');g.addColorStop(.55,'#0a0805');g.addColorStop(1,'#030303');
+ cx.fillStyle=g;cx.fillRect(0,0,1080,1920);
+ cx.globalCompositeOperation='lighter';
+ // silk curves
+ for(let k=0;k<3;k++){
+  const ph=t*.35+k*2.1, yb=1450+k*90-Math.sin(t*.3+k)*60;
+  cx.beginPath();
+  for(let x=-50;x<=1130;x+=20){const y=yb-x*.42+Math.sin(x/260+ph)*70;x==-50?cx.moveTo(x,y):cx.lineTo(x,y)}
+  const lg=cx.createLinearGradient(0,0,1080,0);const m=(Math.sin(t*.8+k)+1)/2;
+  lg.addColorStop(0,'rgba(240,190,90,0)');lg.addColorStop(cl(m*.8),`rgba(250,205,110,${.55-k*.15})`);lg.addColorStop(1,'rgba(240,190,90,0)');
+  cx.strokeStyle=lg;cx.lineWidth=k==0?4:2;cx.shadowColor='rgba(255,200,100,.9)';cx.shadowBlur=18;cx.stroke();cx.shadowBlur=0;
+ }
+ // light sweep at transitions
+ for(const ts of [2.6,9.8,12.4]){const p=(t-ts)/0.9;if(p>0&&p<1){const x=-400+p*1900;
+  const lg=cx.createLinearGradient(x-260,0,x+260,0);lg.addColorStop(0,'rgba(255,210,120,0)');lg.addColorStop(.5,`rgba(255,215,130,${.22*Math.sin(p*Math.PI)})`);lg.addColorStop(1,'rgba(255,210,120,0)');
+  cx.save();cx.translate(540,960);cx.rotate(-.35);cx.translate(-540,-960);cx.fillStyle=lg;cx.fillRect(x-300,-600,600,3200);cx.restore();}}
+ for(const p of P){let y=(p.y-p.v*t)%1920;if(y<0)y+=1920;const x=p.x+Math.sin(t*.7+p.ph)*18;
+  const a=(.35+.65*Math.max(0,Math.sin(t*p.f+p.ph)))*(p.big?.5:.9);const r=p.big?p.r*4:p.r;
+  const rg=cx.createRadialGradient(x,y,0,x,y,r*3);rg.addColorStop(0,`rgba(255,225,150,${a})`);rg.addColorStop(1,'rgba(255,200,100,0)');
+  cx.fillStyle=rg;cx.beginPath();cx.arc(x,y,r*3,0,6.283);cx.fill();}
+}
+
+
+const CODE='SCO-8F3K2A';
+function S(id,o,ty=0,sc=1){const s=$(id).style;s.opacity=o;s.transform=`translateY(${ty}px) scale(${sc})`}
+window.render=function(t){
+ bg(t);
+ $('flash').style.opacity=(t>=9.8&&t<10.4)?.5*(1-(t-9.8)/.6):(t>=12.4?Math.max(0,.6*(1-(t-12.4)/.5)):0);
+ S('hook',eo(t/.3)*(1-eio((t-2.3)/.3)),(1-eo(t/.3))*40);
+ S('hook2',eo((t-.6)/.4)*(1-eio((t-2.3)/.3)),(1-eo((t-.6)/.4))*30);
+ // phone 2.6-12.4
+ const po=eo((t-2.6)/.5)*(1-eio((t-12.2)/.3));
+ $('ph').style.opacity=po;$('ph').style.transform=`translateY(${(1-eo((t-2.6)/.6))*200}px) scale(${.94+.06*eo((t-2.6)/.6)})`;
+ $('note').style.opacity=(t>9.8&&t<12.3)?eo((t-10.2)/.4)*(1-eio((t-12.1)/.3)):0;
+ let s1='',s2='';
+ if(t>=2.6&&t<5.0){s1='<span class="gold">1.</span> Acesse a página';s2='sinalcursosonline.com.br/validar'}
+ else if(t>=5.0&&t<7.4){s1='<span class="gold">2.</span> Digite o código';s2='ou leia o QR Code do certificado'}
+ else if(t>=7.4&&t<9.8){s1='<span class="gold">3.</span> Toque em Validar';s2=''}
+ else if(t>=9.8&&t<12.4){s1='<span class="gold">Pronto!</span> ✅';s2='Os dados aparecem na hora'}
+ $('step').innerHTML=s1;$('step2').textContent=s2;
+ const sb=[2.6,5.0,7.4,9.8,12.4];let st=2.6;for(const b of sb)if(t>=b)st=b;
+ const so=(t>=2.6&&t<12.4)?eo((t-st)/.35)*(1-eio((t-(st==9.8?12.1:st+2.1))/.3)):0;
+ $('step').style.opacity=so;$('step2').style.opacity=so;
+ // path highlight
+ $('path').style.background=(t>3.2&&t<4.6)?`rgba(240,200,103,${.6*Math.sin((t-3.2)/1.4*Math.PI)})`:'transparent';
+ // typing
+ const n=Math.max(0,Math.min(CODE.length,Math.floor((t-5.4)/0.16)));
+ $('code').textContent=CODE.slice(0,n);
+ $('inp').classList.toggle('f',t>5.1);
+ $('cur').style.opacity=(t>5.1&&t<7.6&&Math.floor(t*2.5)%2==0)?1:0;
+ // button
+ const press=(t>7.8&&t<8.1)?.94:1;
+ $('btn').style.transform=`scale(${press})`;
+ const loading=t>8.05&&t<9.8;
+ $('btxt').style.display=loading?'none':'inline';$('spin').style.display=loading?'block':'none';
+ $('spin').style.transform=`rotate(${t*720}deg)`;
+ const r=eo((t-9.8)/.45);$('res').style.opacity=t>=9.8?r:0;$('res').style.transform=`translateY(${(1-r)*40}px) scale(${.95+.05*r})`;
+ // CTA
+ const lp=eo((t-12.5)/.6);$('lg').style.opacity=t>=12.4?lp:0;$('lg').style.transform=`scale(${.8+.2*back((t-12.5)/.6)})`;
+ S('c1',t>=12.4?eo((t-12.8)/.5):0,(1-eo((t-12.8)/.5))*50);
+ S('c2',t>=12.4?eo((t-13.2)/.5):0,0,.85+.15*back((t-13.2)/.5));
+ S('c3',t>=12.4?eo((t-13.7)/.5)*(.75+.25*Math.sin(t*4)):0);
+};
+render(0);
+</script></body></html>

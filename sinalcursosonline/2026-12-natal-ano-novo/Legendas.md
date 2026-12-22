@@ -1,6 +1,6 @@
 # @sinalcursosonline: Natal e Ano Novo (22/12/2026 a 05/01/2027)
 
-Status: aguardando aprovação. Horário: 19h.
+Status: aprovado e agendado. Horário: 18h.
 
 | Data | Post | Arquivos |
 |---|---|---|
@@ -10,7 +10,7 @@ Status: aguardando aprovação. Horário: 19h.
 | seg 28/12 | Carrossel "Professor, prepare-se para 2027" | 03_professor_1 a 5 |
 | qua 30/12 | Carrossel "Mito ou verdade?" | 04_mitos_1 a 5 |
 | sex 01/01 | Post de Ano Novo | 05_ano-novo |
-| dom 03/01 | Reel (a definir) | |
+| dom 03/01 | Reel "Como validar seu certificado" | reel_validacao.mp4 |
 | ter 05/01 | Post enquete "Qual seu primeiro curso de 2027?" | 06_enquete |
 
 ## 22/12: 5 dicas
@@ -77,6 +77,17 @@ Feliz 2027! 🥂✨
 Ano novo, conhecimento novo. Que este seja o ano de tirar seus planos do papel, e conte com a gente nessa jornada.
 
 #feliz2027 #anonovo #metas2027 #sinalcursosonline
+
+## 03/01: Reel validação
+Seu certificado é verdadeiro? Confira em 10 segundos. ✅
+
+1️⃣ Acesse sinalcursosonline.com.br/validar
+2️⃣ Digite o código (ou leia o QR Code do certificado)
+3️⃣ Toque em Validar
+
+Pronto: os dados do certificado aparecem na hora. Seguro, rápido e verificável, do jeito que um certificado deve ser.
+
+#certificado #cursoscomcertificado #cursosonline #cursoslivres #sinalcursosonline
 
 ## 05/01: Enquete
 Qual será o seu primeiro curso de 2027? 👇
