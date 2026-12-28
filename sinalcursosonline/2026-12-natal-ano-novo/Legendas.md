@@ -100,3 +100,20 @@ D) Serviços (Personal Organizer e mais)
 Responda com a letra nos comentários! Link na bio para ver todos os cursos.
 
 #metas2027 #cursosonline #cursoscomcertificado #sinalcursosonline
+
+## Extra (data a definir): Educação Especial e Inclusiva
+Arquivo: 07_educacao-especial.jpg. Status: aguardando Eduardo escolher a data.
+
+Inclusão não é só um conceito: é prática na sala de aula. 💛
+
+No curso Educação Especial e Inclusiva: práticas que transformam, você estuda a legislação (LBI e PNE), o PEI (Plano Educacional Individualizado), as adaptações curriculares e as tecnologias assistivas.
+
+📚 200 horas de carga horária
+📜 Certificado com QR Code de validação
+📱 100% online, no seu ritmo
+
+Ideal para professores e profissionais da educação que querem se atualizar e fortalecer o currículo para seleções e concursos (confira sempre o edital).
+
+💰 R$ 119,90. Link na bio!
+
+#educacaoespecial #educacaoinclusiva #inclusao #professores #PEI #formacaocontinuada #sinalcursosonline
