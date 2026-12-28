@@ -4,6 +4,7 @@ B = "/home/claude/projete"
 BLOBS = {
     "/_blob/3507ae23e68672f65e068a6eef55d507": f"file://{B}/logo/projete-logo-oficial.png",
     "/_blob/a020b828ce0d60c5889e6ee26e7cff2b": "file:///mnt/user-data/uploads/08e4d626-image.jpg",
+    "/_blob/e8e2e2717e490a502a6ca5d5b144c14f": f"file://{B}/anonovo/projete-anonovo-foto.jpg",
 }
 FACE = f"""<style>
 @font-face{{font-family:'Montserrat';src:url('file://{B}/fonts/Montserrat[wght].ttf');font-weight:100 900}}

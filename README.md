@@ -33,6 +33,8 @@ Uma pasta por perfil, com o mesmo nome do @ do Instagram:
 
 - `projeteconsorcio.investimento/`: @projeteconsorcio.investimento (parceiro Projete Consórcio, Criciúma/SC)
   - `2026-12-lancamento/`: primeiros posts do feed e post de Natal (dez/2026)
+  - `2026-12-ano-novo/`: posts 05 e 06 e post de Ano Novo (29/12 a 02/01)
+  - `relatorios/`: análises semanais (segundas)
 
 ## Link público de um arquivo
 

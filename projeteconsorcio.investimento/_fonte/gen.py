@@ -209,6 +209,48 @@ art("P09-natal.dc.html", "09 Feliz Natal", f'''
 </div>
 ''')
 
+
+# 10 Ano Novo (foto full-bleed, sem cabeçalho: a logo já está na foto)
+_an = f"""<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>10 Feliz 2027</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+{FONTS}
+<style>
+body{{margin:0}}
+a{{color:{GOLD}}}a:hover{{color:{GOLD2}}}
+</style>
+</helmet>
+<div style="width: 1080px; height: 1350px; position: relative; overflow: hidden; background: {BLK}; color: {TXT}; font-family: Montserrat, Arial, sans-serif">
+<img src="/_blob/e8e2e2717e490a502a6ca5d5b144c14f" alt="A dupla de consultores da Projete em frente à logo dourada" style="position: absolute; top: 0; left: 0; width: 1080px; height: 1440px; object-fit: cover; display: block">
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 620px; background: linear-gradient(to bottom, rgba(14,13,11,0) 0%, rgba(14,13,11,0.88) 38%, rgba(14,13,11,0.97) 100%)"></div>
+<div aria-hidden="true" style="position: absolute; top: 28px; left: 28px; right: 28px; bottom: 28px; border: 1px solid rgba(212,175,90,0.45); border-radius: 6px; pointer-events: none"></div>
+<div style="position: absolute; left: 72px; right: 72px; bottom: 72px; display: flex; flex-direction: column; gap: 26px">
+<div style="font-size: 26px; font-weight: 600; letter-spacing: 6px; color: {GOLD}">FELIZ ANO NOVO</div>
+<h1 style="margin: 0; {HF}; font-size: 128px; line-height: 1.0; font-weight: 700; color: {TXT}">Feliz <span style="color: {GOLD}">2027!</span></h1>
+<p style="margin: 0; font-size: 32px; line-height: 1.45; color: {TXT}">Que o novo ano traga planos realizados e muitas conquistas. Seguimos juntos projetando o seu futuro.</p>
+{footer(True)}
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{{"$preview":{{"width":1080,"height":1350}}}}'>
+class Component extends DCLogic {{
+renderVals() {{
+return {{}};
+}}
+}}
+</script>
+</body>
+</html>
+"""
+open(os.path.join(P, "P10-anonovo.dc.html"), "w").write(_an)
+
 # ---------- canvas.json ----------
 boards_list = [
     ("Main.dc.html", "01 · Quem somos"),
@@ -221,6 +263,7 @@ boards_list = [
     ("P07-simulacao.dc.html", "07 · Simulação 2027"),
     ("P08-contemplado.dc.html", "08 · Contemplado do mês (modelo)"),
     ("P09-natal.dc.html", "09 · Feliz Natal (24/12)"),
+    ("P10-anonovo.dc.html", "10 · Feliz 2027 (31/12)"),
 ]
 TAGS = "#consorcio #consorcioimobiliario #consorciodeautomovel #criciuma #criciumasc #sulcatarinense #planejamentofinanceiro #projeteconsorcio"
 captions = {
@@ -232,6 +275,7 @@ captions = {
     "P06-mito.dc.html": "LEGENDA 06\nMITO! ❌ Consórcio não é só para quem pode esperar.\nCom planejamento de lance, muita gente é contemplada bem antes do fim do plano.\nQual outro mito você já ouviu sobre consórcio? Conta nos comentários 👇\n" + TAGS,
     "P07-simulacao.dc.html": "LEGENDA 07\n2027 está chegando. Qual é a sua meta? 🚗🏡\nCréditos a partir de R$ 100 mil com meia parcela até a contemplação [CONFIRMAR CONDIÇÕES].\nManda “QUERO SIMULAR” no WhatsApp e receba uma proposta personalizada.\n" + TAGS,
     "P09-natal.dc.html": "LEGENDA 09 (Natal, 24/12 às 12h)\nFeliz Natal! 🎄✨\nQue a sua casa se encha de paz, saúde e alegria nesta data tão especial.\nObrigado a cada cliente e parceiro que confiou na Projete em 2026. Em 2027, seguimos juntos projetando o seu futuro com sabedoria.\nBoas festas!\nEquipe Projete\n#feliznatal #natal2026 #boasfestas #criciuma #criciumasc #projeteconsorcio",
+    "P10-anonovo.dc.html": "LEGENDA 10 (Ano Novo, 31/12 às 15h)\nFeliz 2027! 🥂✨\nQue o novo ano venha cheio de saúde, paz e planos realizados.\nObrigado por confiar na Projete. Em 2027, seguimos juntos para transformar cada objetivo em conquista: o carro novo, a casa própria, o patrimônio que você sonha.\nConte com a gente!\n#feliz2027 #anonovo #metas2027 #criciuma #criciumasc #projeteconsorcio",
     "P08-contemplado.dc.html": "LEGENDA 08 (modelo para cada contemplação)\nMais um sonho realizado! 🎉 Parabéns, [NOME]! Contemplado(a) com a carta de [VALOR] para conquistar [O BEM].\nObrigado pela confiança na Projete. O próximo pode ser você!\n(Pedir autorização do cliente antes de postar foto e nome.)\n" + TAGS,
 }
 def _fmt(c):
