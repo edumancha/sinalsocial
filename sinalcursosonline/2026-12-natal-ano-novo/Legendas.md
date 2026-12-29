@@ -4,14 +4,15 @@ Status: aprovado e agendado. Horário: 18h.
 
 | Data | Post | Arquivos |
 |---|---|---|
-| ter 22/12 | Carrossel "5 dicas para concluir seu curso" | 01_dicas_1 a 6 |
-| qui 24/12 | Post de Natal | 02_natal |
-| sáb 26/12 | Reel "Certificado em 4 passos" | reel_4passos.mp4 |
-| seg 28/12 | Carrossel "Professor, prepare-se para 2027" | 03_professor_1 a 5 |
+| ter 22/12 | Carrossel "5 dicas" (publicado) | 01_dicas_1 a 6 |
+| qui 24/12 | Post de Natal (publicado) | 02_natal |
+| sáb 26/12 | Reel "4 passos" (publicado) | reel_4passos.mp4 |
+| seg 28/12 | Carrossel Professor (publicado) | 03_professor_1 a 5 |
+| ter 29/12 | Post Educação Especial e Inclusiva | 07_educacao-especial |
 | qua 30/12 | Carrossel "Mito ou verdade?" | 04_mitos_1 a 5 |
-| sex 01/01 | Post de Ano Novo | 05_ano-novo |
-| dom 03/01 | Reel "Como validar seu certificado" | reel_validacao.mp4 |
-| ter 05/01 | Post enquete "Qual seu primeiro curso de 2027?" | 06_enquete |
+| qui 31/12 | Post de Ano Novo | 05_ano-novo |
+| sex 01/01 | Reel "Como validar seu certificado" | reel_validacao.mp4 |
+| sáb 02/01 | Post enquete | 06_enquete |
 
 ## 22/12: 5 dicas
 Começou um curso e quer chegar até o certificado? 🎯
@@ -101,8 +102,8 @@ Responda com a letra nos comentários! Link na bio para ver todos os cursos.
 
 #metas2027 #cursosonline #cursoscomcertificado #sinalcursosonline
 
-## Extra (data a definir): Educação Especial e Inclusiva
-Arquivo: 07_educacao-especial.jpg. Status: aguardando Eduardo escolher a data.
+## 29/12: Educação Especial e Inclusiva
+Arquivo: 07_educacao-especial.jpg. Status: agendado.
 
 Inclusão não é só um conceito: é prática na sala de aula. 💛
 
@@ -114,6 +115,6 @@ No curso Educação Especial e Inclusiva: práticas que transformam, você estud
 
 Ideal para professores e profissionais da educação que querem se atualizar e fortalecer o currículo para seleções e concursos (confira sempre o edital).
 
-💰 R$ 119,90. Link na bio!
+💰 R$ 119,90, ou R$ 107,91 com o cupom LANCASINAL10 (por tempo limitado). Link na bio!
 
 #educacaoespecial #educacaoinclusiva #inclusao #professores #PEI #formacaocontinuada #sinalcursosonline
