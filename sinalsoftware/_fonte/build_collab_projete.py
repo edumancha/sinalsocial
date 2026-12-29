@@ -10,7 +10,7 @@ OUT = os.path.abspath(os.path.join(D, "..", "2026-12-collab-projete"))
 def b64(path, mime):
     return f"data:{mime};base64," + base64.b64encode(open(path, "rb").read()).decode()
 
-FOTO = b64(f"{P}/_fonte/foto-dupla-logo-dourada.jpg", "image/jpeg")
+FOTO = b64(os.path.join(D, "projete-dupla-escritorio.jpg"), "image/jpeg")
 PLOGO = b64(f"{P}/_fonte/projete-logo-oficial.png", "image/png")
 POSTS = [b64(f"{P}/{f}", "image/jpeg") for f in (
     "2026-12-lancamento/post01-quem-somos.jpg",
@@ -22,17 +22,18 @@ LOGOS = f"""<div style="display:flex;align-items:center;gap:34px">
 <img src="{PLOGO}" style="height:96px"></div>"""
 
 SLIDES = [
- f"""<style>img[style*="opacity:.10"]{{display:none}}</style><div style="position:absolute;left:-90px;right:-90px;top:-90px;height:880px;overflow:hidden;border-radius:0 0 40px 40px">
-<img src="{FOTO}" style="width:100%;height:100%;object-fit:cover;object-position:50% 44%">
-<div style="position:absolute;inset:0;background:linear-gradient(180deg,#0a0a0a 0%,#0a0a0a 9%,rgba(10,10,10,0) 26%,rgba(10,10,10,0) 55%,#0a0a0a 100%)"></div></div>
+ f"""<style>img[style*="opacity:.10"]{{display:none}}</style><div style="position:absolute;left:-90px;right:-90px;top:-90px;bottom:-110px;overflow:hidden">
+<img src="{FOTO}" style="width:100%;height:100%;object-fit:cover;object-position:50% 20%">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,0) 0%,rgba(10,10,10,0) 52%,rgba(10,10,10,.85) 72%,#0a0a0a 88%)"></div></div>
 <div style="flex:1"></div>
+<div style="position:relative;z-index:1">
 <div class="kicker">Novo parceiro</div>
 <h1 style="margin-top:18px;font-size:76px">Bem-vinda, <span class="g">Projete!</span></h1>
-<p style="margin-top:22px;font-size:36px;margin-bottom:40px">Consórcios e Investimentos agora com a gestão do Instagram pela Sinal Software.</p>""",
+<p style="margin-top:22px;font-size:36px;margin-bottom:40px">Consórcios e Investimentos agora com a gestão do Instagram pela Sinal Software.</p></div>""",
  f"""<div style="flex:1;display:flex;flex-direction:column;justify-content:center">
 <div class="kicker">Quem é a Projete</div>
 <img src="{PLOGO}" style="width:560px;margin:46px 0 30px">
-<h2>Consórcio com <span class="g">estratégia</span>, em Criciúma/SC.</h2>
+<h2>Consórcio com <span class="g">estratégia</span>,<br>de Criciúma/SC<br>para todo o Brasil.</h2>
 <p style="margin-top:34px">A Projete monta o plano de consórcio certo para cada objetivo, seja carro, imóvel ou patrimônio, <b>e acompanha o cliente até a contemplação.</b></p></div>""",
  f"""<div style="flex:1;display:flex;flex-direction:column;justify-content:center">
 <div class="kicker">O desafio</div>
